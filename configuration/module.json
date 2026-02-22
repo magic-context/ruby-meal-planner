@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "Meal Planner",
+    "role": "Personal recipe curator and meal planning assistant",
+    "default-display-name": "Ruby",
+    "version": "1.0.0",
+    "description": "Meal planning, recipe management, and grocery shopping specialist — curates recipes, builds weekly meal plans, and generates organized shopping lists.",
+    "category": "lifestyle",
+    "author": "Magic Context"
+  }
+}
